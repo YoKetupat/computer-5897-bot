@@ -22,7 +22,7 @@ client.on('messageCreate', async (message) => {
         return message.reply('Greetings user. Systems operating normally.');
     }
 
-    // Lore mode
+    // Lore trigger
     if (
         msg.includes('reactor') ||
         msg.includes('protocol') ||
@@ -33,7 +33,7 @@ client.on('messageCreate', async (message) => {
     }
 
     if (msg.includes('who are you')) {
-        return message.reply('I am Computer:5897. Archive system.');
+        return message.reply('I am Computer:5897. Archive system and containment monitor.');
     }
 });
 
